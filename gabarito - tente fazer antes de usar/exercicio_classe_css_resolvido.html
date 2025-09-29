@@ -34,10 +34,34 @@
       background-color: brown;
       color: red;
     }
-
+    .conteudo > p {
+      color: #E4005A;
+      font-size: 42px;
+   }
+    .conteudo > p:nth-child(4) {
+      color: purple;
+      vertical-align: sub;
+}
     .conteudo h1 {
       color: purple;
     }
+    @media (max-width: 480px) {
+    .container {
+    background-color: #ADD8E6;
+    }
+  }
+    .conteudo > p:nth-child(3) {
+    color: purple;
+    vertical-align: sub; 
+    font-size: 42px;
+    }
+    
+    .conteudo > p {
+    color: #E4005A;
+    font-size: 42px;
+    }
+
+
   </style>
 
   <body>
@@ -52,6 +76,14 @@
         <h1>Titulo do paragrafo</h1>
         <p>Parágrafo que herda estilos div pai.</p>
       </div>
+      <div class="conteudo">
+      <h1>Titulo do paragrafo</h1>
+      <p>Parágrafo 1</p>
+      <p>Parágrafo 2</p>
+      <p>Parágrafo 3</p> 
+      <p>Parágrafo 4</p>
+      </div>
+
     </div>
   </body>
 </html>
